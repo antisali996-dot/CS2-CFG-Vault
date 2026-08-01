@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build outputs
+build/
+dist/
+*.exe
+
+# Local user data (SQLite database, imported CFG files and ZIPs)
+configs/
+*.db
+*.zip
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
